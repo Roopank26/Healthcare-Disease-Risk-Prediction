@@ -48,7 +48,7 @@ Plotly dashboard, and produces four PDF reports.
 ## 3. Project Structure
 
 ```
-Real-World-Healthcare-Analytics/
+Healthcare-Disease-Risk-Prediction/
 ├── dataset/
 │   ├── raw_dataset.csv          # bundled UCI Heart Disease data
 │   └── cleaned_dataset.csv      # produced by the pipeline
