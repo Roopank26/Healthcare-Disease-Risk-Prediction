@@ -1,0 +1,9 @@
+model,best_cv_roc_auc,best_params
+Logistic Regression,0.9178,"{'clf__C': 0.1, 'clf__class_weight': None}"
+Random Forest,0.9168,"{'clf__max_depth': 10, 'clf__min_samples_leaf': 1, 'clf__n_estimators': 100}"
+SVM,0.9125,"{'clf__C': 0.1, 'clf__class_weight': 'balanced', 'clf__kernel': 'linear'}"
+XGBoost,0.9013,"{'clf__learning_rate': 0.05, 'clf__max_depth': 3, 'clf__n_estimators': 100}"
+Gradient Boosting,0.8953,"{'clf__learning_rate': 0.05, 'clf__max_depth': 3, 'clf__n_estimators': 100}"
+KNN,0.8922,"{'clf__n_neighbors': 11, 'clf__weights': 'distance'}"
+Naive Bayes,0.888,{'clf__var_smoothing': 1e-09}
+Decision Tree,0.7949,"{'clf__max_depth': None, 'clf__min_samples_split': 10}"
